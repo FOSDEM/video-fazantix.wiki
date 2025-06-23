@@ -1,4 +1,6 @@
-Fazantix is a live video mixer. Features:
+Fazantix is a live video mixer.
+
+Features:
 - headless
 - low latency (1 frame?)
 - mixing at 1080p resolution, 60 Hz refresh rate
@@ -6,6 +8,11 @@ Fazantix is a live video mixer. Features:
 - ingestion: local from v4l2/file/stdin, over the network from ffmpeg/gstreamer/...
 - output: raw video to stdout
 - persistent on sources dropping
+- json api
+
+Limitations:
+- no audio mixing
+- no interactive gui (yet, but easy to implement)
 
 ## ingest
 - v4l2
