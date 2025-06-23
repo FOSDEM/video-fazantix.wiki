@@ -27,3 +27,4 @@ curl 'http://mixer_ip:6666/scene' -H "Content-Type: application/json" --data '{"
 </pre>
 
 ## config file example
+https://github.com/FOSDEM/video-fazantix/blob/master/sample_config.yaml
