@@ -24,5 +24,6 @@ Limitations:
 <pre>curl 'http://<mixer ip>:6666/scene' -H "Content-Type: application/json" --data '{"name": "dedo"}'
 curl 'http://<mixer ip>:6666/scene' -H "Content-Type: application/json" --data '{"name": "default"}'
 curl 'http://<mixer ip>:6666/scene' -H "Content-Type: application/json" --data '{"name": "baba"}'
+</pre>
 
 ## config file example
