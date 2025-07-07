@@ -4,3 +4,5 @@
   - Set up the box config for all boxes.
   - Drop a box into each room and wire it up with fewer wires than with laptop
   - Done.
+- (on its way to be) headless
+- multiple scenes rendering to multiple outputs
