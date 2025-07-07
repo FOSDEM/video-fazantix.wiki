@@ -1,5 +1,5 @@
-- This probably is cheaper than laptop + capture card + audio interface.
-- This setup allows the lecturer to bring their own laptop. If you want that, you need two capture cards.
+- probably cheaper than laptop + capture card + audio interface
+- allows the lecturer to bring their own laptop. Quite important if working with software developers doing live demos. If you want that, you need two capture cards. The >=2026 box has those builtin.
 - Faster setup per room:
   - Set up the box config for all boxes.
   - Drop a box into each room and wire it up with fewer wires than with laptop
